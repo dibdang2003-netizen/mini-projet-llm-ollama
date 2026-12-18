@@ -48,7 +48,7 @@ tests/test_all.py Tests (faux serveur Ollama, pas besoin de modèle)
 
 ## Exécution
 ```bash
-streamlit run app.py     # interface graphique
+python -m streamlit run app.py     # interface graphique
 python cli.py            # version terminal
 ```
 Tests : `python tests/test_all.py`
