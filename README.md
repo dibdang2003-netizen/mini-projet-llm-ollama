@@ -39,7 +39,7 @@ tests/test_all.py Tests (faux serveur Ollama, pas besoin de modèle)
    ```
 3. Cloner le dépôt et installer les dépendances :
    ```bash
-   git clone https://github.com/<votre-compte>/mini-projet-llm-ollama.git
+   git clone https://github.com/dibdang2003-netizen/mini-projet-llm-ollama.git
    cd mini-projet-llm-ollama
    python -m venv .venv
    source .venv/bin/activate      # Windows : .venv\Scripts\activate
